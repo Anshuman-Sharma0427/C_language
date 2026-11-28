@@ -186,20 +186,17 @@ int main(){
         for(int j=1;j<=7;j++){
             if(j>mid && j<b){
                 printf(" ");
-                if(j==4){
-                    x--;
-                }
             }else{
                 printf("%d",x);
-                if(j<4){x++;}
-                else{x--;}
-
-                
+                if(j<mid){x++;}
+                if(j>mid){x--;}
             }
         }
         mid--;
         b++;
         printf("\n");
+        }
+        
+       return 0;
     }
-    return 0;
-}
+
