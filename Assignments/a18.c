@@ -178,3 +178,28 @@
 // }
 
 
+int main(){
+    int mid = 4;
+    int b = 4;
+    for(int i=1;i<=4;i++){
+        int x = 1;
+        for(int j=1;j<=7;j++){
+            if(j>mid && j<b){
+                printf(" ");
+                if(j==4){
+                    x--;
+                }
+            }else{
+                printf("%d",x);
+                if(j<4){x++;}
+                else{x--;}
+
+                
+            }
+        }
+        mid--;
+        b++;
+        printf("\n");
+    }
+    return 0;
+}
