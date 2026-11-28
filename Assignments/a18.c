@@ -189,7 +189,7 @@ int main(){
             }else{
                 printf("%d",x);
                 if(j<mid){x++;}
-                if(j>mid){x--;}
+                else{x--;}
             }
         }
         mid--;
