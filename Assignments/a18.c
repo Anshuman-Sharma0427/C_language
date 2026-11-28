@@ -187,9 +187,7 @@ int main(){
             if(j>mid && j<b){
                 printf(" ");
             }else{
-                printf("%d",x);
-                if(j<mid){x++;}
-                else{x--;}
+                
             }
         }
         mid--;
