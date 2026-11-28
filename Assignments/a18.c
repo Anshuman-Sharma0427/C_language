@@ -177,26 +177,57 @@
 //     return 0;
 // }
 
+// int main(){
+//     int mid = 4;
+//     int b = 4;
+//     for(int i=1;i<=4;i++){
+//         int x = 1;
+//         for(int j=0;j<=7;j++){
+//             if(j<=mid || j>=b){
+//                 printf("%d",x);
+//                 if(j<mid){x++;}
+//                 if(j>=b){x--;}
+//             }else{
+//                 printf(" ");
+//             }
+//         }
+//         mid--;
+//         b++;
+//         printf("\n");
+//         }
 
-int main(){
+//        return 0;
+//     }
+
+int main()
+{
     int mid = 4;
     int b = 4;
-    for(int i=1;i<=4;i++){
-        int x = 1;
-        for(int j=0;j<=7;j++){
-            if(j<=mid || j>=b){
-                printf("%d",x);
-                if(j<mid){x++;}
-                if(j>=b){x--;}
-            }else{
+    for (int i = 1; i <= 4; i++)
+    {
+        int x = 65;
+        for (int j = 1; j <= 7; j++)
+        {
+            if (j <= mid || j >= b)
+            {
+                printf("%c", x);
+                if (j < mid)
+                {
+                    x++;
+                }
+                if (j >= b)
+                {
+                    x--;
+                }
+            }
+            else
+            {
                 printf(" ");
             }
         }
         mid--;
         b++;
         printf("\n");
-        }
-        
-       return 0;
     }
-
+    return 0;
+}
