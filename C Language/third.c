@@ -42,4 +42,25 @@ int main()
 }
 
 // there is a end() pre defined function used to end a program in between and we pass 0 inside it , which means same when we write 0 in after return in the end of our program.
-// Also there is a system("clear") func. , used to clear the terminal screen  
+// Also there is a system("clear") func. , used to clear the terminal screen 
+
+int main()
+{
+    // Menu Driven Program 
+
+    while(1)
+    {
+        system("clear");
+        printf("\n 1. Factorial");
+        printf("\n 2. Sum of 2 Digits");
+        printf("\n 3. Prime Number Check");
+        printf("\n 4. Exit");
+
+        printf("\nEnter your Choice");
+        int x;
+        scanf("%d",&x);
+
+        switch
+
+    }
+}
