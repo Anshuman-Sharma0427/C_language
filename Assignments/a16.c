@@ -29,7 +29,7 @@ int main(){
     // printf("Enter a Number: ");
     // scanf("%d",&n);
     
-    while(n<10){
+    while(n<1000){
         count = 0;
         sum = 0;
         a=n;
