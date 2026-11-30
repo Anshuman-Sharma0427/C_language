@@ -104,6 +104,20 @@ void q2_20()
     }
 }
 
+void q3_20()
+{
+    char ch;
+    int x;
+    printf("Enter alphabet: ");
+    scanf("%c",ch);
+    x = (ch>64 && ch<91) +2*(ch>96 && ch<123);
+    switch(x)
+    {
+        
+    }
+
+}
+
 int main()
 {
     // q1_20();
