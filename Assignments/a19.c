@@ -101,13 +101,7 @@ void q3_19()
     
 }
 
-void q4_19()
-{
-    int a,b,c;
-    printf("Enter the length of sides of a triangle: ");
-    scanf("%d %d %d",&a,&b,&c);
-    
-}
+
 
 int main()
 {
@@ -159,7 +153,9 @@ int main()
 
     // q2_19();
 
-    q3_19();
+    // q3_19();
+
+    q4_19();
 
     printf("\n");
     return 0;
