@@ -113,7 +113,16 @@ void q3_20()
     x = (ch>64 && ch<91) +2*(ch>96 && ch<123);
     switch(x)
     {
-        
+        case 1:
+        printf("%c is Uppercase Alphabet",x);
+        break;
+
+        case 2:
+        printf("%c is LowerCase Alphabet",x);
+        break;
+
+        default:
+        printf("%c is a Special Character",x);
     }
 
 }
@@ -121,7 +130,8 @@ void q3_20()
 int main()
 {
     // q1_20();
-    q2_20();
+    // q2_20();
+    q3_20();
     printf("\n");
     return 0;
 }
