@@ -58,6 +58,56 @@ void q2_19()
     }
 }
 
+void q3_19()
+{
+    int x;
+    printf("Enter your day number: ");
+    scanf("%d",&x);
+
+    switch(x)
+    {
+        case 1:
+        printf("It's Monday.Monday: Start strong, stay focused.");
+        break;
+
+        case 2:
+        printf("Tuesday: Keep moving, build momentum.");
+        break;
+
+        case 3:
+        printf("Wednesday: Halfway there, keep going.");
+        break;
+
+        case 4:
+        printf("Thursday: Stay steady, finish strong.");
+        break;
+
+        case 5:
+        printf("Friday: Wrap it up, celebrate your wins.");
+        break;
+
+        case 6:
+        printf("Saturday: Slow down, enjoy your time.");
+        break;
+
+        case 7:
+        printf("Sunday: Rest well, reset for tomorrow.");
+        break;
+
+        default:
+        printf("Invalid Number. Choose Again");
+    }
+
+    
+}
+
+void q4_19()
+{
+    int a,b,c;
+    printf("Enter the length of sides of a triangle: ");
+    scanf("%d %d %d",&a,&b,&c);
+    
+}
 
 int main()
 {
@@ -107,7 +157,9 @@ int main()
     //     printf("Please Enter Valid Number");
     // }
 
-    q2_19();
+    // q2_19();
+
+    q3_19();
 
     printf("\n");
     return 0;
