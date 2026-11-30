@@ -109,20 +109,20 @@ void q3_20()
     char ch;
     int x;
     printf("Enter alphabet: ");
-    scanf("%c",ch);
+    scanf("%c",&ch);
     x = (ch>64 && ch<91) +2*(ch>96 && ch<123);
     switch(x)
     {
         case 1:
-        printf("%c is Uppercase Alphabet",x);
+        printf("%c is Uppercase Alphabet",ch);
         break;
 
         case 2:
-        printf("%c is LowerCase Alphabet",x);
+        printf("%c is LowerCase Alphabet",ch);
         break;
 
         default:
-        printf("%c is a Special Character",x);
+        printf("%c is a Special Character",ch);
     }
 
 }
