@@ -101,7 +101,29 @@ void q3_19()
     
 }
 
+void q5_19()
+{
+    int var;
+    printf("Enter a number(1-3): ");
+    scanf("%d",&var);
+    switch(var)
+    {
+        case 1:
+        printf("good");
+        break;
 
+        case 2:
+        printf("better");
+        break;
+
+        case 3:
+        printf("best");
+        break;
+
+        default:
+        printf("invalid");
+    }
+}
 
 int main()
 {
@@ -155,7 +177,7 @@ int main()
 
     // q3_19();
 
-    q4_19();
+    q5_19();
 
     printf("\n");
     return 0;
