@@ -127,11 +127,39 @@ void q3_20()
 
 }
 
+int q4_20()
+{
+    char ch;
+    printf("Enter a character: ");
+    scanf("%c",&ch);
+
+    int x = (ch=='A' || ch=='a' || ch=='E' || ch=='e' || ch=='i' || ch=='I' || ch=='O' || ch=='o' || ch=='U' || ch=='u')+2*(ch<65 || (ch>90 && ch<97) || ch>122);
+
+    switch(x)
+    {
+        case 0:
+        printf("%c is a consonant",ch);
+        break;
+
+        case 1:
+        printf("%c is a vowel",ch);
+        break;
+
+        case 2:
+        printf("It is a special character");
+        break;
+
+        default:
+        printf("Invalid Choice");
+    }
+}
+
 int main()
 {
     // q1_20();
     // q2_20();
-    q3_20();
+    // q3_20();
+     q4_20();
     printf("\n");
     return 0;
 }
