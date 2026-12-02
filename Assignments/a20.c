@@ -130,7 +130,7 @@ void q4_20()
 {
     char ch;
     printf("Enter a character: ");
-    scanf("%c", &ch);
+    scanf(" %c", &ch);
 
     int x = (ch == 'A' || ch == 'a' || ch == 'E' || ch == 'e' || ch == 'i' || ch == 'I' || ch == 'O' || ch == 'o' || ch == 'U' || ch == 'u') + 2 * (ch < 65 || (ch > 90 && ch < 97) || ch > 122);
 
