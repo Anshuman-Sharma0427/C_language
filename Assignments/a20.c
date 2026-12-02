@@ -224,7 +224,7 @@ void q5_20()
                     break;
                 }
             }
-            if (i >= sqrt(a))
+            if (i > sqrt(a))
             {
                 printf("%d is a prime number", a);
             }
