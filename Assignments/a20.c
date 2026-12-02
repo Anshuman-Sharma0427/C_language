@@ -154,83 +154,88 @@ void q4_20()
 void q5_20()
 {
     int x;
-    printf("1. Calculate LCM\n2. Calculate Sum\n3. Volume of Cuboid\n4. Check Prime\nChoose One Options: ");
-    scanf("%d",&x);
+    printf("1. Calculate LCM\n2. Calculate Sum\n3. Volume of Cuboid\n4. Check Prime\n5. Exit\nChoose One Options: ");
+    scanf("%d", &x);
 
-    switch(x)
+    switch (x)
     {
-        case 1:
+    case 1:
+    {
+        int a, b;
+        printf("Enter two numbers: ");
+        scanf("%d %d", &a, &b);
+        int l = a > b ? a : b;
+        for (int i = l;; i++)
         {
-            int a,b;
-            printf("Enter two numbers: ");
-            scanf("%d %d",&a,&b);
-            int l = a>b?a:b;
-            for(int i=l;;i++){
-                if(i%a==0 && i%b==0){
-                    printf("%d is the LCM of %d and %d",i,a,b);
+            if (i % a == 0 && i % b == 0)
+            {
+                printf("%d is the LCM of %d and %d", i, a, b);
+                break;
+            }
+        }
+        break;
+    }
+
+    case 2:
+    {
+        int a, n, sum = 0;
+        printf("Enter a number: ");
+        scanf("%d", &a);
+        n = a;
+        while (n)
+        {
+            int digit = n % 10;
+            sum += digit;
+            n /= 10;
+        }
+        printf("%d is the sum of digits of %d", sum, a);
+        break;
+    }
+
+    case 3:
+    {
+        int l, w, h;
+        printf("Enter the length,width,height of cuboid: ");
+        scanf("%d %d %d", &l, &w, &h);
+        printf("%d is the volume of this cuboid", l * w * h);
+        break;
+    }
+
+    case 4:
+    {
+        int a, i;
+        printf("Enter a number: ");
+        scanf("%d", &a);
+        if (a == 2)
+        {
+            printf("It is a prime number");
+        }
+        else if (a % 2 == 0 || a == 1)
+        {
+            printf("It is not a prime number");
+        }
+        else
+        {
+            for (i = 3; i <= sqrt(a); i += 2)
+            {
+                if (a % i == 0)
+                {
+                    printf("%d is not a prime number", a);
                     break;
                 }
             }
-            break;
-        }
-
-        case 2:
-        {
-            int a,sum=0;
-            printf("Enter a number: ");
-            scanf("%d",&a);
-            while(a)
+            if (i >= sqrt(a))
             {
-                int digit = a%10;
-                sum+=digit;
-                a/=10;
+                printf("%d is a prime number", a);
             }
-            printf("%d is the sum of digits of %d",sum,a);
-            break;
         }
+        break;
+    }
 
-        case 3:
-        {
-            int l,w,h;
-            printf("Enter the length,width,height of cuboid: ");
-            scanf("%d %d %d",&l,&w,&h);
-            printf("%d is the volume of this cuboid",l*w*h);
-            break;
-        }
-
-        case 4:
-        {
-            int a,i;
-            printf("Enter a number: ");
-            if(a==2)
-            {
-                printf("It is a prime number");
-            }
-            else if(a%2==0 || a==1)
-            {
-                printf("It is not a prime number");
-            }
-            else{
-                for(i=3;i<=sqrt(a);i+=2)
-                {
-                    if(a%i==0){
-                        printf("%d is not a prime number",a);
-                        break;
-                    }
-
-                }
-                if(i==sqrt(a))
-                {
-                    printf("%d is a prime number",a);
-                }
-            }
-            break;
-        }
-
-        case 5:
+    case 5:
         exit(0);
 
-        default:
+    default:
         printf("Invalid Choice\nChoose Again!");
     }
 }
