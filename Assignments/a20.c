@@ -109,48 +109,44 @@ void q3_20()
     char ch;
     int x;
     printf("Enter alphabet: ");
-    scanf("%c",&ch);
-    x = (ch>64 && ch<91) +2*(ch>96 && ch<123);
-    switch(x)
+    scanf("%c", &ch);
+    x = (ch > 64 && ch < 91) + 2 * (ch > 96 && ch < 123);
+    switch (x)
     {
-        case 1:
-        printf("%c is Uppercase Alphabet",ch);
+    case 1:
+        printf("%c is Uppercase Alphabet", ch);
         break;
 
-        case 2:
-        printf("%c is LowerCase Alphabet",ch);
+    case 2:
+        printf("%c is LowerCase Alphabet", ch);
         break;
 
-        default:
-        printf("%c is a Special Character",ch);
+    default:
+        printf("%c is a Special Character", ch);
     }
-
 }
 
-int q4_20()
+void q4_20()
 {
     char ch;
     printf("Enter a character: ");
-    scanf("%c",&ch);
+    scanf("%c", &ch);
 
-    int x = (ch=='A' || ch=='a' || ch=='E' || ch=='e' || ch=='i' || ch=='I' || ch=='O' || ch=='o' || ch=='U' || ch=='u')+2*(ch<65 || (ch>90 && ch<97) || ch>122);
+    int x = (ch == 'A' || ch == 'a' || ch == 'E' || ch == 'e' || ch == 'i' || ch == 'I' || ch == 'O' || ch == 'o' || ch == 'U' || ch == 'u') + 2 * (ch < 65 || (ch > 90 && ch < 97) || ch > 122);
 
-    switch(x)
+    switch (x)
     {
-        case 0:
-        printf("%c is a consonant",ch);
+    case 0:
+        printf("%c is a consonant", ch);
         break;
 
-        case 1:
-        printf("%c is a vowel",ch);
+    case 1:
+        printf("%c is a vowel", ch);
         break;
 
-        case 2:
+    case 2:
         printf("It is a special character");
         break;
-
-        default:
-        printf("Invalid Choice");
     }
 }
 
@@ -159,7 +155,7 @@ int main()
     // q1_20();
     // q2_20();
     // q3_20();
-     q4_20();
+    q4_20();
     printf("\n");
     return 0;
 }
