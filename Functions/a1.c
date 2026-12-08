@@ -89,7 +89,7 @@ void firstN(int a)
 void OddNum(int a)
 {
     int i=1;
-    while(i<a)
+    while(i<=a)
     {
         printf("%d\n",i);
         i+=2;
