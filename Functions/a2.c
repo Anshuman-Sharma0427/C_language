@@ -1,5 +1,5 @@
 #include <stdio.h>
-#include<math.h>
+#include <math.h>
 // Take Something , Return Something
 
 int f1(int);
@@ -54,7 +54,7 @@ int main()
 
     int n;
     printf("Enter a number: ");
-    scanf("%d",&n);
+    scanf("%d", &n);
     f5(n);
     printf("\n");
     return 0;
@@ -134,27 +134,35 @@ int f4(int n, int d)
 
 void f5(int n)
 {
-    for(int i=2;i<=sqrt(n);i++)
+    int i;
+    for(i=2;i <= sqrt(n);i++)
     {
-        if(n%i==0)
+        if (n % i == 0)
         {
             if(i==2){
                 printf("%d\n",i);
-            }else if(i%2==0){
+            }
+            else if (i % 2 == 0)
+            {
                 continue;
-            }else{
+            }
+            else
+            {
                 int j;
-                for(j=3;j<=sqrt(i);j+=2)
+                for (j = 3; j <= sqrt(i); j += 2)
                 {
-                    if(i%j==0){
+                    if (i % j == 0)
+                    {
                         break;
                     }
                 }
-                if(j>=sqrt(i)){
-                    printf("%d\n",i);
-                    continue;
+                if (j >= sqrt(i))
+                {
+                    printf("%d", j);
                 }
             }
         }
+
+        
     }
 }
