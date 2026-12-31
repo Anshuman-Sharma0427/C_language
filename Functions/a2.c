@@ -25,11 +25,11 @@ int main()
 
     //----------------------------------
 
-    // int n, r;
-    // printf("Enter the number of items and selected items: ");
-    // scanf("%d %d", &n, &r);
+    int n, r;
+    printf("Enter the number of items and selected items: ");
+    scanf("%d %d", &n, &r);
 
-    // printf("%d", f2(n, r));
+    printf("%d", f2(n, r));
 
     //----------------------------------
 
@@ -52,10 +52,10 @@ int main()
 
     //----------------------------------
 
-    int n;
-    printf("Enter a number: ");
-    scanf("%d", &n);
-    f5(n);
+    // int n;
+    // printf("Enter a number: ");
+    // scanf("%d", &n);
+    // f5(n);
     printf("\n");
     return 0;
 }
@@ -73,43 +73,32 @@ int f1(int x)
 
 int f2(int n, int r)
 {
-    int fact_n = 1, fact_r = 1, fact_nr = 1, l, a, c;
-    l = n > r ? n : r;
-    a = n < r ? n : r;
-    for (int i = 1; i <= l; i++)
-    {
-        fact_n *= i;
-    }
+    int fact_n , fact_r , fact_nr ,c;
+    
+    // for (int i = 1; i <= n; i++)
+    // {
+    //     fact_n *= i;
+    //     if(i<=r){
+    //         fact_r*=i;
+    //     }
+    //     if(i<=n-r){
+    //         fact_nr*=i;
+    //     }
+    // }
 
-    for (int i = 1; i <= a; i++)
-    {
-        fact_r *= i;
-    }
-
-    for (int i = 1; i <= l - a; i++)
-    {
-        fact_nr *= i;
-    }
+    fact_n = f1(n);
+    fact_r = f1(r);
+    fact_nr = f1(n-r);
 
     c = fact_n / (fact_r * fact_nr);
     return c;
+
 }
 
 int f3(int n, int r)
 {
-    int fact_n = 1, fact_nr = 1, l, s, p;
-    l = n > r ? n : r;
-    s = n < r ? n : r;
-
-    for (int i = 1; i <= l; i++)
-    {
-        fact_n *= i;
-    }
-
-    for (int i = 1; i <= l - s; i++)
-    {
-        fact_nr *= i;
-    }
+    int fact_n = 1, fact_nr = 1,p;
+    
 
     p = fact_n / fact_nr;
     return p;
@@ -121,15 +110,12 @@ int f4(int n, int d)
     {
         if (d == n % 10)
         {
-            break;
+            return 1;
         }
         n /= 10;
     }
 
-    if (n != 0)
-        return 1;
-    else
-        return 0;
+    return 0;
 }
 
 void f5(int n)

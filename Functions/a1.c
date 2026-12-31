@@ -56,8 +56,7 @@ int main()
 
 float area(float a)
 {
-    float area = 3.14*a*a;
-    return area;
+    return 3.14*a*a;
 }
 
 float simpleInterest(float p,float r,float t)
