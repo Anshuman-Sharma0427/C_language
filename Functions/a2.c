@@ -134,35 +134,5 @@ int f4(int n, int d)
 
 void f5(int n)
 {
-    int i;
-    for(i=2;i <= sqrt(n);i++)
-    {
-        if (n % i == 0)
-        {
-            if(i==2){
-                printf("%d\n",i);
-            }
-            else if (i % 2 == 0)
-            {
-                continue;
-            }
-            else
-            {
-                int j;
-                for (j = 3; j <= sqrt(i); j += 2)
-                {
-                    if (i % j == 0)
-                    {
-                        break;
-                    }
-                }
-                if (j >= sqrt(i))
-                {
-                    printf("%d", j);
-                }
-            }
-        }
-
-        
-    }
+    
 }
